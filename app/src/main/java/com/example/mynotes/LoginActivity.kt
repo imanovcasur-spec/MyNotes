@@ -1,5 +1,6 @@
 package com.example.mynotes
 
+import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
 import android.widget.EditText
@@ -26,7 +27,8 @@ class LoginActivity : AppCompatActivity() {
             if (username.isEmpty() || password.isEmpty()) {
                 Toast.makeText(this, "Bütün xanaları doldurun", Toast.LENGTH_SHORT).show()
             } else if (username == validUsername && password == validPassword) {
-                Toast.makeText(this, "Giriş uğurludur", Toast.LENGTH_SHORT).show()
+                startActivity(Intent(this, MainActivity::class.java))
+                finish()
             } else {
                 Toast.makeText(this, "İstifadəçi adı və ya parol yanlışdır", Toast.LENGTH_SHORT).show()
             }
