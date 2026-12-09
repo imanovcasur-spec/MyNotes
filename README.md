@@ -26,6 +26,6 @@ Sadə Android qeyd tətbiqi (Kotlin, Android Studio).
 
 ## Quraşdırma
 1. Repo-nu klonla
-3. Android Studio ilə aç
-4. Gradle sinxronizasiyasını gözlə
-5. Emulyatorda və ya telefonda **Run** et
+2. Android Studio ilə aç
+3. Gradle sinxronizasiyasını gözlə
+4. Emulyatorda və ya telefonda **Run** et
